@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Locket</title>
+<style>
+body {
+  margin: 0;
+  background: #17140e;
+  color: white;
+  font-family: Arial;
+  text-align: center;
+}
+header {
+  padding: 25px;
+  color: #f5d47b;
+  font-size: 30px;
+  font-weight: bold;
+}
+.card {
+  margin: 25px;
+  padding: 25px;
+  border-radius: 25px;
+  background: linear-gradient(145deg,#f8df9b,#a77b30);
+  color: #33240c;
+}
+button {
+  background: #e9c46a;
+  border: 0;
+  padding: 15px 25px;
+  border-radius: 25px;
+  font-size: 16px;
+}
+</style>
+</head>
+<body>
+<header>✦ LOCKET ✦</header>
+<div class="card">
+<h2>Welcome to Locket Gold</h2>
+<p>Chia sẻ khoảnh khắc cùng bạn bè</p>
+<button onclick="document.getElementById('photo').click()">
+Chọn ảnh
+</button>
+<input id="photo" type="file" accept="image/*" hidden
+onchange="document.getElementById('preview').src=URL.createObjectURL(this.files[0])">
+<br><br>
+<img id="preview" style="width:100%;border-radius:18px">
+</div>
+</body>
+</html>
